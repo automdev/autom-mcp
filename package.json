@@ -6,7 +6,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "autom-mcp": "./dist/stdio.js"
+    "autom-mcp": "dist/stdio.js"
   },
   "exports": {
     ".": {

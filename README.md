@@ -1,5 +1,7 @@
 # Autom MCP Server
 
+[![automdev/autom-mcp MCP server](https://glama.ai/mcp/servers/automdev/autom-mcp/badges/score.svg)](https://glama.ai/mcp/servers/automdev/autom-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [Autom](https://www.autom.dev) SERP API.
 
 Google, Bing and Brave search results as structured JSON — web, maps, news, shopping, images, jobs and AI Mode.
