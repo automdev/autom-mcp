@@ -1,5 +1,7 @@
 # Autom MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-automdev-autom-mcp-9c3ef1e1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-automdev-autom-mcp-9c3ef1e1)
+
 [![automdev/autom-mcp MCP server](https://glama.ai/mcp/servers/automdev/autom-mcp/badges/score.svg)](https://glama.ai/mcp/servers/automdev/autom-mcp)
 
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [Autom](https://www.autom.dev) SERP API.
